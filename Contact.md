@@ -1,5 +1,5 @@
 # Contact Elooly10 Here!
 ## Contact Elooly10 (All of Elooly)
 *  Contact Space...
-## Contact Elooly Emplooly Write ("Name: Message")
+## Contact Elooly Employee Write ("Name: Message")
 * Contact Space...
